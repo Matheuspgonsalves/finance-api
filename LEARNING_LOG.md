@@ -41,7 +41,7 @@ Painel de controle do meu progresso, mantido por Claude. Duas partes:
 
 ### Tratamento de erros
 - [x] Por que centralizar tratamento de erro em vez de `try/catch` espalhado (conceito; implementação no Degrau 4)
-- [ ] Assinatura de 4 parâmetros do middleware de erro no Express
+- [x] Assinatura de 4 parâmetros do middleware de erro no Express
 
 ### Qualidade e testes
 - [ ] ⭐ Testes de integração dos endpoints (Vitest/Jest + Supertest)
